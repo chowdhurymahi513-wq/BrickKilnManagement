@@ -41,3 +41,4 @@ B=1, C=2, D=3, E=4, F=5, G:H=6:7, I:J=8:9, K:L=10:11, M:N=12:13, O:P=14:15, Q=16
 - Test on a copy of the workbook before using official records
 
 Never use the starter on the only copy of important data. Keep backups.
+Build retry
