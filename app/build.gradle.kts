@@ -28,5 +28,6 @@ android {
 
 dependencies {
     implementation("org.apache.poi:poi-ooxml:5.2.5")
+    implementation("androidx.activity:activity-ktx:1.10.1")
 }
 
