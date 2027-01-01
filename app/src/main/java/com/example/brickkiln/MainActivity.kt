@@ -1,6 +1,6 @@
 package com.example.brickkiln
 
-import android.app.Activity
+import androidx.activity.ComponentActivity
 import android.content.Intent
 import android.graphics.pdf.PdfDocument
 import android.os.Bundle
@@ -8,7 +8,6 @@ import android.view.Gravity
 import android.view.View
 import android.widget.*
 import androidx.activity.result.contract.ActivityResultContracts
-import androidx.appcompat.app.AppCompatActivity
 import org.apache.poi.xssf.usermodel.XSSFWorkbook
 import org.apache.poi.ss.usermodel.Workbook
 import java.io.File
@@ -18,7 +17,7 @@ import java.io.FileOutputStream
 data class Entry(val name:String, val sheet:String, val rows:MutableList<Int>, val section:String,
                  val address:String, val phones:List<Pair<String,String>>)
 
-class MainActivity : Activity() {
+class MainActivity : ComponentActivity() {
     private lateinit var root: LinearLayout
     private lateinit var areaSpinner: Spinner
     private lateinit var nameSpinner: Spinner
